@@ -1,6 +1,6 @@
 // Generated at build time (vite.config.ts). Caches only this site's own files.
-const CACHE = 'nexus-finance-71436754eddf';
-const FILES = ["./","manifest.webmanifest","icons/icon-192.png","icons/icon-512.png","icons/apple-touch-icon.png","assets/index-CWbuQdJU.js","assets/libsodium-wrappers-_S7R1nk0.js","assets/index-CdrKjak3.css","assets/instrument-sans-latin-ext-wdth-normal-C5E2Gvlv.woff2","assets/instrument-sans-latin-wdth-normal-BVScPF0l.woff2"];
+const CACHE = 'nexus-finance-1de5533cb922';
+const FILES = ["./","manifest.webmanifest","icons/icon-192.png","icons/icon-512.png","icons/apple-touch-icon.png","assets/index-n98zBaSc.js","assets/libsodium-wrappers-BB48U7Qp.js","assets/index-Q4M49mZ7.css","assets/instrument-sans-latin-ext-wdth-normal-C5E2Gvlv.woff2","assets/instrument-sans-latin-wdth-normal-BVScPF0l.woff2"];
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(FILES)));
 });
